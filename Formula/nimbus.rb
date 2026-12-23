@@ -6,24 +6,24 @@
 class Nimbus < Formula
   desc "Local-first AI agent framework (headless gateway + CLI)"
   homepage "https://github.com/nimbus-agent/Nimbus"
-  version "12.17.0"
+  version "12.18.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/nimbus-agent/Nimbus/releases/download/v12.17.0/nimbus-headless-macos-arm64.tar.gz"
-      sha256 "9b4ac658559a5efd83049b7bc377a382c32106dfa44684a798672a3c84bcc27b"
+      url "https://github.com/nimbus-agent/Nimbus/releases/download/v12.18.0/nimbus-headless-macos-arm64.tar.gz"
+      sha256 "84122a5fa8d7cb157fcd393f9b043c93c60e883c7f33a6bcdb5d0b258725d954"
     end
     on_intel do
-      url "https://github.com/nimbus-agent/Nimbus/releases/download/v12.17.0/nimbus-headless-macos-x64.tar.gz"
-      sha256 "c6ca64d47572902754275b625e3dd09c00cd49330f3ced7d0436b2913434434a"
+      url "https://github.com/nimbus-agent/Nimbus/releases/download/v12.18.0/nimbus-headless-macos-x64.tar.gz"
+      sha256 "6c42b2ad1c24cf6fdb12c265b77e1ff2858957a38610fa875ba1687bb88c2777"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/nimbus-agent/Nimbus/releases/download/v12.17.0/nimbus-headless-linux-amd64-v12.17.0.tar.gz"
-      sha256 "4f80a55c4066125e48958a53eca876c790cd1887dd912cc8d55433bb92d20918"
+      url "https://github.com/nimbus-agent/Nimbus/releases/download/v12.18.0/nimbus-headless-linux-amd64-v12.18.0.tar.gz"
+      sha256 "2858dbd9c782f7dca07a6387dce7dfd86b5386361a9244f8f2cdd237902ce41a"
     end
   end
 
@@ -60,6 +60,6 @@ class Nimbus < Formula
   end
 
   test do
-    assert_match "12.17.0", shell_output("#{bin}/nimbus --version")
+    assert_match "12.18.0", shell_output("#{bin}/nimbus --version")
   end
 end
