@@ -1,9 +1,9 @@
 cask "nimbus-desktop" do
   arch arm: "arm64", intel: "x64"
 
-  version "12.24.0"
-  sha256 arm:   "54854f2b01bf514f276932b904ccdd73788d3bc901aa43afadb5e3a23fd137c9",
-         intel: "7ec96959d55aa3f29e5f10e62719f0d7e7809348dc64a4a7dfee4dba9ec317a6"
+  version "12.25.0"
+  sha256 arm:   "9b12e40844705f498a7248e6fd51faaa741366f7d7e63319f8645a44446db66a",
+         intel: "192199cdd86f2e493993e5ac6e70e190744c90c012a3cf668401d2e957be4314"
 
   url "https://github.com/nimbus-agent/Nimbus/releases/download/v#{version}/nimbus-desktop-macos-#{arch}.dmg",
       verified: "github.com/nimbus-agent/Nimbus/"
